@@ -14,6 +14,8 @@ PAGES = {
                    'Redwan Meslem, Executive Director of the Enterprise Ethereum Alliance, on digital asset strategy, Ethereum protocol research and institutional implementation.', 'ProfilePage'),
     'projects.html': ('Ethereum & Tokenization Projects | Redwan Meslem',
                       'Ethereum tools and research by Redwan Meslem: tokenization, digital identity, agent payments, protocol intelligence and institutional adoption.', 'CollectionPage'),
+    'writing.html': ('Writing | Redwan Meslem',
+                     'Articles and research by Redwan Meslem on tokenized assets, AP2, Ethereum governance, privacy and AI agents.', 'CollectionPage'),
     'ai-operations.html': ('Running an Organization with Agents | Redwan Meslem',
                            'Redwan Meslem on using agents to coordinate organizational workflows, connect information and keep people responsible for decisions.', 'Article'),
     'speaking-media.html': ('Blockchain & Institutional Finance Talks | Redwan Meslem',
@@ -137,6 +139,7 @@ This personal website contains his professional profile, project index, speaking
 - [Homepage](https://helloredwan.me/index.html.md): Current role and professional focus.
 - [Projects](https://helloredwan.me/projects.html.md): Ethereum Intelligence, Policy Tracker, Shibui, Rialto, protocol tools and earlier ChainSafe work.
 - [Speaking and media](https://helloredwan.me/speaking-media.html.md): Dated appearances, topics, recordings and event links.
+- [Writing](https://helloredwan.me/writing.html.md): Articles and research on Shibui, Rialto, Ethereum governance, privacy and AI agents.
 - [Running an organization with agents](https://helloredwan.me/ai-operations.html.md): Connecting information and workflows with human ownership and review.
 - [A passport for tokenized markets](https://helloredwan.me/passport-for-tokenized-markets.html.md): Shared investor eligibility across Ethereum networks.
 - [How to choose a privacy solution on Ethereum](https://helloredwan.me/choosing-ethereum-privacy.html.md): Comparing privacy options for institutional transactions.

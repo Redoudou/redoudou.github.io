@@ -27,7 +27,7 @@ navbar-links:
   # Resources:
   #  - Beautiful Jekyll: "https://beautifuljekyll.com"
   #  - Learn markdown: "https://www.markdowntutorial.com/"
-  Articles: "https://helloredwan.me"
+  Writing: "writing.html"
 
 ################
 # --- Logo --- #
@@ -286,6 +286,7 @@ exclude:
   - profile.md
   - index.html.md
   - projects.html.md
+  - writing.html.md
   - ai-operations.html.md
   - speaking-media.html.md
   - passport-for-tokenized-markets.html.md

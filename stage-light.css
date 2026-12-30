@@ -189,12 +189,12 @@ body { margin: 0; }
 #redwan-design-directions .research-card:focus-visible { outline-color: var(--story-accent); }
 #redwan-design-directions .research-card:active .research-card-face { border-color: var(--story-accent); }
 @media (hover: hover) and (pointer: fine) {
-  #redwan-design-directions .research-card:hover .research-card-face { border-color: var(--story-accent); }
+  #redwan-design-directions .research-card:is(a, button):hover .research-card-face { border-color: var(--story-accent); }
   #redwan-design-directions .research-card:hover .research-action { text-decoration: underline; text-underline-offset: 4px; }
 }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   #redwan-design-directions .research-card-face { transition: transform 180ms cubic-bezier(.23,1,.32,1), border-color 180ms ease; }
-  #redwan-design-directions .research-card:hover .research-card-face { transform: translateY(-2px); }
+  #redwan-design-directions .research-card:is(a, button):hover .research-card-face { transform: translateY(-2px); }
 }
 @container (max-width: 590px) {
   #redwan-design-directions .research-grid { grid-template-columns: minmax(0, 1fr); }
@@ -242,7 +242,8 @@ body { margin: 0; }
 }
 #redwan-design-directions .stage-skip:focus { transform: translateY(0); }
 
-#redwan-design-directions .direction-nav nav a[aria-current="page"] {
+#redwan-design-directions .direction-nav nav a[aria-current="page"],
+#redwan-design-directions .direction-nav nav a[aria-current="location"] {
   color: #dceaa1;
   text-decoration: underline;
   text-underline-offset: 5px;
@@ -265,6 +266,23 @@ body { margin: 0; }
 #redwan-design-directions .work-index .research-title { font-size: clamp(24px, 2.6cqw, 32px); }
 #redwan-design-directions .directory-page .research-title,
 #redwan-design-directions .directory-page .research-deck { margin: 0; }
+#redwan-design-directions .writing-list { padding: 0; }
+#redwan-design-directions .writing-list > article:first-child { grid-column: 1 / -1; }
+#redwan-design-directions .writing-list > article:not(:first-child) .research-title { font-size: clamp(24px, 2.6cqw, 32px); }
+#redwan-design-directions .writing-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  margin-top: auto;
+  color: var(--story-accent);
+}
+#redwan-design-directions .writing-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 15px;
+  text-underline-offset: 4px;
+}
 #redwan-design-directions .project-github,
 #redwan-design-directions .year-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
 #redwan-design-directions .project-github a,
