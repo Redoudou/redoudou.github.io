@@ -1,24 +1,27 @@
 """Keep crawler metadata and text copies aligned with the public pages."""
+import hashlib
 import html
 import json
 import re
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin
+from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = 'https://helloredwan.me/'
+CSS_VERSION = hashlib.sha256((ROOT / 'stage-light.css').read_bytes()).hexdigest()[:12]
 PERSON = json.loads((ROOT / '_data/person.json').read_text())
 PAGES = {
-    'index.html': ('Redwan Meslem | Institutional Blockchain & Ethereum Adoption',
-                   'Redwan Meslem, Executive Director of the Enterprise Ethereum Alliance, on digital asset strategy, Ethereum protocol research and institutional implementation.', 'ProfilePage'),
-    'projects.html': ('Ethereum & Tokenization Projects | Redwan Meslem',
-                      'Ethereum tools and research by Redwan Meslem: tokenization, digital identity, agent payments, protocol intelligence and institutional adoption.', 'CollectionPage'),
+    'index.html': ('Redwan Meslem | Executive Director, Enterprise Ethereum Alliance',
+                   'Redwan Meslem leads the Enterprise Ethereum Alliance, bringing financial institutions and Ethereum teams together on stablecoins, tokenization and open standards.', 'ProfilePage'),
+    'projects.html': ('Work | Redwan Meslem',
+                      'Redwan Meslem’s work leading the Enterprise Ethereum Alliance, launching Ethereum Intelligence and building developer tools at ChainSafe.', 'CollectionPage'),
     'writing.html': ('Writing | Redwan Meslem',
-                     'Articles and research by Redwan Meslem on tokenized assets, AP2, Ethereum governance, privacy and AI agents.', 'CollectionPage'),
+                     'Articles and research on investor eligibility, Shibui, Rialto, AP2 payments, Ethereum governance, privacy and AI agents.', 'CollectionPage'),
     'ai-operations.html': ('Running an Organization with Agents | Redwan Meslem',
                            'Redwan Meslem on using agents to coordinate organizational workflows, connect information and keep people responsible for decisions.', 'Article'),
-    'speaking-media.html': ('Blockchain & Institutional Finance Talks | Redwan Meslem',
+    'speaking-media.html': ('Speaking | Redwan Meslem',
                             'Talks, panels and interviews with Redwan Meslem on Ethereum, institutional blockchain adoption, tokenization and financial infrastructure.', 'CollectionPage'),
     'passport-for-tokenized-markets.html': ('A passport for tokenized markets | Redwan Meslem',
                                            'How shared eligibility credentials could help assets circulate across Ethereum networks.', 'Article'),
@@ -39,6 +42,7 @@ class MainText(HTMLParser):
         self.page_url = page_url
         self.out = []
         self.link_stack = []
+        self.cards = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -52,30 +56,55 @@ class MainText(HTMLParser):
             self.out.append('\n')
         elif tag == 'a':
             self.out.append('[')
-            self.link_stack.append(urljoin(self.page_url, attrs.get('href', '')))
+            url = urljoin(self.page_url, attrs['href'])
+            card = 'card-link' in attrs.get('class', '').split()
+            self.link_stack.append((url, card))
+            if card:
+                self.cards.append({'@type': 'ListItem', 'position': len(self.cards) + 1,
+                                   'url': url, 'name': ''})
 
     def handle_endtag(self, tag):
         if tag == 'a' and self.link_stack:
-            self.out.append('](' + self.link_stack.pop() + ') ')
+            url, card = self.link_stack.pop()
+            if card:
+                self.cards[-1]['name'] = ' '.join(self.cards[-1]['name'].split())
+            self.out.append('](' + url + ') ')
         elif tag in ('h1', 'h2', 'h3', 'p', 'div', 'section', 'summary', 'figure', 'figcaption'):
             self.out.append('\n\n')
         elif tag in ('span', 'strong'):
             self.out.append(' ')
 
     def handle_data(self, value):
+        if self.link_stack and self.link_stack[-1][1]:
+            self.cards[-1]['name'] += value
         self.out.append(re.sub(r'\s+', ' ', value))
 
     def text(self):
-        result = ''.join(self.out)
+        result = re.sub(r'[ \t]+', ' ', ''.join(self.out))
         result = re.sub(r'[ \t]+\n', '\n', result)
         result = re.sub(r'\n[ \t]+', '\n', result)
         return re.sub(r'\n{3,}', '\n\n', result).strip() + '\n'
 
 
+def main_content(source, canonical):
+    main = re.search(r'<main\b[^>]*>(.*?)</main>', source, re.S).group(1)
+    # Omit navigation that precedes the article or the archive.
+    main = re.sub(r'<a class="story-back".*?</a>|<nav\b.*?</nav>', '', main, flags=re.S)
+    parser = MainText(canonical)
+    parser.feed(main)
+    return parser
+
+
+sitemap = ET.Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+directory = []
+articles = []
 for filename, (title, description, kind) in PAGES.items():
     path = ROOT / filename
     source = path.read_text()
     canonical = BASE if filename == 'index.html' else BASE + filename
+    content = main_content(source, canonical)
+    ET.SubElement(ET.SubElement(sitemap, 'url'), 'loc').text = canonical
+    source = re.sub(r'stage-light\.css(?:\?v=[a-f0-9]+)?', 'stage-light.css?v=' + CSS_VERSION, source)
     source = re.sub(r'<title>.*?</title>', '<title>' + html.escape(title) + '</title>', source, count=1)
     source = re.sub(r'<meta name="description" content="[^"]*"\s*/?>', '', source)
     source = re.sub(r'\n?<!-- Discovery metadata -->.*?<!-- /Discovery metadata -->\n?', '', source, flags=re.S)
@@ -88,9 +117,15 @@ for filename, (title, description, kind) in PAGES.items():
     elif kind == 'Article':
         headline = ('Running an organization with agents' if filename == 'ai-operations.html'
                     else title.removesuffix(' | Redwan Meslem'))
-        page.update(headline=headline, author={'@id': PERSON['@id']}, about=ARTICLE_TOPICS[filename])
+        page.update(headline=headline, author={'@id': PERSON['@id']}, about=ARTICLE_TOPICS[filename],
+                    mainEntityOfPage=canonical)
     else:
         page['about'] = {'@id': PERSON['@id']}
+        if filename in ('writing.html', 'projects.html'):
+            page['mainEntity'] = {'@type': 'ItemList', 'itemListElement': content.cards}
+    label = page.get('headline', title.split(' | ')[0])
+    listing = articles if kind == 'Article' else directory
+    listing.append(f'- [{label}]({BASE}{filename}.md): {description}')
     schema = {'@context': 'https://schema.org', '@graph': [PERSON, website, page]}
     fields = {
         'description': description, 'author': PERSON['name'],
@@ -114,39 +149,27 @@ for filename, (title, description, kind) in PAGES.items():
     ])
     source = source.replace('</head>', '\n' + '\n'.join(metadata) + '\n</head>')
     path.write_text(source)
-    main = re.search(r'<main\b[^>]*>(.*?)</main>', source, re.S).group(1)
-    # Collapse controls are UI copy, not additional profile content.
-    main = re.sub(r'<span class="appearance-more">.*?</span></span>', '', main, flags=re.S)
-    main = re.sub(r'<(?:div|p) class="(?:overline|portrait-caption)"[^>]*>.*?</(?:div|p)>', '', main, flags=re.S)
-    parser = MainText(canonical)
-    parser.feed(main)
-    (ROOT / (filename + '.md')).write_text(parser.text() + '\nSource: ' + canonical + '\n')
+    (ROOT / (filename + '.md')).write_text(content.text() + '\nSource: ' + canonical + '\n')
 
 bio = (ROOT / 'aboutme.md').read_text()
 bio = re.sub(r'^---\n.*?\n---\n', '# Redwan Meslem\n\n', bio, count=1, flags=re.S)
-(ROOT / 'profile.md').write_text(bio)
-(ROOT / 'llms.txt').write_text('''# Redwan Meslem
+bio = bio.replace('](/', '](' + BASE)
+(ROOT / 'profile.md').write_text(bio + '\nSource: ' + BASE + 'aboutme/\n')
+ET.SubElement(ET.SubElement(sitemap, 'url'), 'loc').text = BASE + 'aboutme/'
+ET.indent(sitemap)
+xml = ET.tostring(sitemap, encoding='unicode')
+(ROOT / 'sitemap-main.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n' + xml + '\n')
 
-> Executive Director of the Enterprise Ethereum Alliance, working on institutional blockchain adoption, Ethereum, tokenization and open standards.
-
-Redwan connects global institutions with Ethereum teams and decentralized infrastructure. His work covers digital asset strategy, institutional use of blockchain, financial asset tokenization, interoperability, identity and attestations, and agent-payment research. Before EEA, he led developer tooling and infrastructure programs at ChainSafe Systems, including web3.js.
-
-This personal website contains his professional profile, project index, speaking archive and writing. Project descriptions distinguish experiments and research from established standards or production deployments. Public references supporting the biography are linked in the profile.
-
-## Profile and work
-
-- [Professional profile](https://helloredwan.me/profile.md): Biography, background and public references.
-- [Homepage](https://helloredwan.me/index.html.md): Current role and professional focus.
-- [Projects](https://helloredwan.me/projects.html.md): Ethereum Intelligence, Policy Tracker, Shibui, Rialto, protocol tools and earlier ChainSafe work.
-- [Speaking and media](https://helloredwan.me/speaking-media.html.md): Dated appearances, topics, recordings and event links.
-- [Writing](https://helloredwan.me/writing.html.md): Articles and research on Shibui, Rialto, Ethereum governance, privacy and AI agents.
-- [Running an organization with agents](https://helloredwan.me/ai-operations.html.md): Connecting information and workflows with human ownership and review.
-- [A passport for tokenized markets](https://helloredwan.me/passport-for-tokenized-markets.html.md): Shared investor eligibility across Ethereum networks.
-- [How to choose a privacy solution on Ethereum](https://helloredwan.me/choosing-ethereum-privacy.html.md): Comparing privacy options for institutional transactions.
-
-## Optional
-
-- [LinkedIn](https://www.linkedin.com/in/redwanmeslem/): Professional profile.
-- [GitHub](https://github.com/Redoudou): Public code and projects.
-''')
-print(f'Updated metadata and text copies for {len(PAGES)} pages, plus profile.md and llms.txt.')
+# Build the directory from the same titles, URLs and descriptions as the HTML.
+guide = [
+    '# ' + PERSON['name'], '', '> ' + PERSON['description'], '',
+    '## Profile and work', '',
+    f'- [Biography]({BASE}profile.md): Career history and public references.',
+    *directory, '',
+    '## Articles', '', *articles, '',
+    '## Optional', '',
+    '- [LinkedIn](https://www.linkedin.com/in/redwanmeslem/): Professional profile.',
+    '- [GitHub](https://github.com/Redoudou): Public code and research.', '',
+]
+(ROOT / 'llms.txt').write_text('\n'.join(guide))
+print(f'Updated discovery files for {len(PAGES)} pages and the profile.')

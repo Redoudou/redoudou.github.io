@@ -1,106 +1,76 @@
-# Projects
+# Work
 
-Ethereum tools and research.
+Programs I’ve led and tools I’ve helped build.
 
-[
+Executive Director · Since January 2025
 
-Featured program
+## [Enterprise Ethereum Alliance](https://entethalliance.org/about/)
 
-## Ethereum Intelligence
+We’ve brought financial institutions and Ethereum startups together at 90+ events worldwide to discuss stablecoins and tokenization.
 
-Helping institutions turn Ethereum upgrades into product decisions.
+Program
 
-View project ↗
+## [Ethereum Intelligence](https://intelligence.entethalliance.org/)
 
-](https://intelligence.entethalliance.org/)
-- [
+I launched monthly briefings where financial institutions can ask Ethereum engineers how upgrades will affect their systems.
 
-## Digital Asset Policy Tracker
+## Research and tools
 
-Track 20 global agencies and their digital asset policy news.
+### [Shibui](https://hub.entethalliance.org/rnd-rwa-erc3643-eas/)
 
-View project ↗
+A prototype for checking investor eligibility with ERC-3643 tokens and Ethereum attestations.
 
-](https://policy.entethalliance.org/)
-- [
+### [Rialto](https://hub.entethalliance.org/rialto-ap2-eth/)
 
-## Shibui
+An experiment linking payment authorizations under AP2 to transactions on Ethereum.
 
-An experiment in identity standards on Ethereum using the Ethereum Attestation Service. Think ICAO for tokenized financial instruments.
+### [Ethereum Governance Futures](https://helloredwan.me/Ethereum-Governance-Futures/)
 
-View project ↗
+My independent research into how Ethereum can govern shared infrastructure over the long term.
 
-](https://hub.entethalliance.org/rnd-rwa-erc3643-eas/)
-- [
+### [Ethereum Atlas](https://intelligence.entethalliance.org/atlas.html)
 
-## Rialto
+A guide to who shapes Ethereum upgrades and where institutions can participate.
 
-Connecting the AP2 payment standard to Ethereum standards so agents can pay onchain.
+### [EIP Matrix](https://intelligence.entethalliance.org/eip-matrix.html)
 
-View project ↗
+A way to identify which Ethereum proposals could affect a product or service.
 
-](https://hub.entethalliance.org/rialto-ap2-eth/)
-- [
+### [Ethereum Transaction Cost Planner](https://intelligence.entethalliance.org/gas-simulator.html)
 
-## The EIP Matrix
+A calculator for comparing transaction costs under the proposed EIP-2780 fee changes.
 
-Ethereum proposals and their product impact.
+### [Digital Asset Policy Tracker](https://policy.entethalliance.org/)
 
-View project ↗
+A map of digital asset policy changes across regulatory agencies.
 
-](https://intelligence.entethalliance.org/eip-matrix.html)
-- [
+### [Trellis](https://hub.entethalliance.org/ops-finance/trellis/index.html)
 
-## Ethereum Gas Fee Calculator
+A comparison of Ethereum rollups and other networks by stablecoin supply and total value locked.
 
-Model L1 costs under proposed EIP-2780 changes.
+## Earlier work at ChainSafe
 
-View project ↗
+I led developer tooling and infrastructure programs for open-source blockchain teams.
 
-](https://intelligence.entethalliance.org/gas-simulator.html)
-- [
+### [web3.js](https://github.com/web3/web3.js)
 
-## The Trellis
+The JavaScript library developers use to interact with Ethereum.
 
-Compare rollups and networks by TVL and stablecoins.
+### [Filecoin Substrate Bridge](https://github.com/ChainSafe/filecoindot)
 
-View project ↗
+A bridge connecting Substrate applications to Filecoin storage.
 
-](https://hub.entethalliance.org/ops-finance/trellis/index.html)
-- [
+More work at ChainSafe
 
-## Ethereum Atlas
-
-Who shapes Ethereum, and how to participate.
-
-View project ↗
-
-](https://intelligence.entethalliance.org/atlas.html)
-- [
-
-## Ethereum Governance Futures
-
-Exploring how Ethereum makes decisions.
-
-View project ↗
-
-](https://helloredwan.me/Ethereum-Governance-Futures/)
-
-Earlier work at ChainSafe
-
-Projects I led as a product manager.
-
-- web3.js  [Code ↗](https://github.com/web3/web3.js)
-- Polkadot Index Network Token (PINT)  [Code ↗](https://github.com/ChainSafe/PINT)
-- Filecoin Substrate Bridge  [Code ↗](https://github.com/ChainSafe/filecoindot)
-- Near MetaMask Snap  [Code ↗](https://github.com/ChainSafe/near-snap)
-- The Graph Arweave Integration  [Code ↗](https://github.com/graphprotocol/thegarii)
-- API3 in Rust  [Code ↗](https://github.com/ChainSafe/api3-rust)
-- Polywrap SDK for Substrate  [Code ↗](https://github.com/ChainSafe/integrations)
+- [Polkadot Index Network Token (PINT)](https://github.com/ChainSafe/PINT)
+- [Near MetaMask Snap](https://github.com/ChainSafe/near-snap)
+- [The Graph Arweave Integration](https://github.com/graphprotocol/thegarii)
+- [API3 in Rust](https://github.com/ChainSafe/api3-rust)
+- [Polywrap SDK for Substrate](https://github.com/ChainSafe/integrations)
 - Zcash Web Wallet Feasibility
 - Token Drop via Dune & The Graph
 - W-OTS+ for XXNetwork
 
-[My GitHub ↗](https://github.com/Redoudou) [EEA GitHub ↗](https://github.com/EntEthAlliance)
+[My GitHub](https://github.com/Redoudou) [EEA GitHub](https://github.com/EntEthAlliance)
 
 Source: https://helloredwan.me/projects.html

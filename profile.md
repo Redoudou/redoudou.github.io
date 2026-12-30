@@ -11,9 +11,9 @@ I have participated in an ERC-3643 Association delegation to the **SEC Crypto Ta
 
 ## Explore my work
 
-- [Ethereum tools and research](/projects.html)
-- [Speaking and media](/speaking-media.html)
-- [Running an organization with agents](/ai-operations.html)
+- [Work](https://helloredwan.me/projects.html)
+- [Speaking and media](https://helloredwan.me/speaking-media.html)
+- [Writing](https://helloredwan.me/writing.html)
 
 ## Public references
 
@@ -21,3 +21,5 @@ I have participated in an ERC-3643 Association delegation to the **SEC Crypto Ta
 - [EEA appointment and career background](https://entethalliance.org/enterprise-ethereum-alliance-accelerates-strategic-vision-with-new-leadership-and-board-appointments/)
 - [SEC meeting record, July 16, 2025](https://www.sec.gov/files/ctf-memo-erc-3643-association-071625.pdf)
 - [Sibos panel and transcript](https://appliedblockchain.com/resources/sibos-2025-applied-blockchain-citi-linux-foundation-panel)
+
+Source: https://helloredwan.me/aboutme/

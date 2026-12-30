@@ -23,11 +23,13 @@ author: Redwan Meslem
 ###############################################
 
 navbar-links:
-  About Me: "aboutme"
+  Work: "projects.html"
+  Speaking: "speaking-media.html"
   # Resources:
   #  - Beautiful Jekyll: "https://beautifuljekyll.com"
   #  - Learn markdown: "https://www.markdowntutorial.com/"
   Writing: "writing.html"
+  About Me: "aboutme"
 
 ################
 # --- Logo --- #
