@@ -287,8 +287,6 @@ exclude:
   - index.html.md
   - projects.html.md
   - writing.html.md
-  - rialto-ap2-payments.html.md
-  - ethereum-protocol-changes.html.md
   - ai-operations.html.md
   - speaking-media.html.md
   - passport-for-tokenized-markets.html.md
