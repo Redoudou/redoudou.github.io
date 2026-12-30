@@ -2,22 +2,21 @@
 
 > Executive Director of the Enterprise Ethereum Alliance, working on institutional blockchain adoption, Ethereum, tokenization and open standards.
 
-Redwan connects global institutions with Ethereum teams and decentralized infrastructure. His work covers digital asset strategy, institutional use of blockchain, financial asset tokenization, interoperability, identity and attestations, and agent-payment research. Before EEA, he led developer tooling and infrastructure programs at ChainSafe Systems, including web3.js.
-
-This personal website contains his professional profile, project index, speaking archive and writing. Project descriptions distinguish experiments and research from established standards or production deployments. Public references supporting the biography are linked in the profile.
-
 ## Profile and work
 
-- [Professional profile](https://helloredwan.me/profile.md): Biography, background and public references.
-- [Homepage](https://helloredwan.me/index.html.md): Current role and professional focus.
-- [Projects](https://helloredwan.me/projects.html.md): Ethereum Intelligence, Policy Tracker, Shibui, Rialto, protocol tools and earlier ChainSafe work.
-- [Speaking and media](https://helloredwan.me/speaking-media.html.md): Dated appearances, topics, recordings and event links.
-- [Writing](https://helloredwan.me/writing.html.md): Articles and research on Shibui, Rialto, Ethereum governance, privacy and AI agents.
-- [Running an organization with agents](https://helloredwan.me/ai-operations.html.md): Connecting information and workflows with human ownership and review.
-- [A passport for tokenized markets](https://helloredwan.me/passport-for-tokenized-markets.html.md): Shared investor eligibility across Ethereum networks.
-- [How to choose a privacy solution on Ethereum](https://helloredwan.me/choosing-ethereum-privacy.html.md): Comparing privacy options for institutional transactions.
+- [Biography](https://helloredwan.me/profile.md): Career history and public references.
+- [Redwan Meslem](https://helloredwan.me/index.html.md): Redwan Meslem leads the Enterprise Ethereum Alliance, bringing financial institutions and Ethereum teams together on stablecoins, tokenization and open standards.
+- [Work](https://helloredwan.me/projects.html.md): Redwan Meslem’s work leading the Enterprise Ethereum Alliance, launching Ethereum Intelligence and building developer tools at ChainSafe.
+- [Writing](https://helloredwan.me/writing.html.md): Articles and research on investor eligibility, Shibui, Rialto, AP2 payments, Ethereum governance, privacy and AI agents.
+- [Speaking](https://helloredwan.me/speaking-media.html.md): Talks, panels and interviews with Redwan Meslem on Ethereum, institutional blockchain adoption, tokenization and financial infrastructure.
+
+## Articles
+
+- [Running an organization with agents](https://helloredwan.me/ai-operations.html.md): Redwan Meslem on using agents to coordinate organizational workflows, connect information and keep people responsible for decisions.
+- [A passport for tokenized markets](https://helloredwan.me/passport-for-tokenized-markets.html.md): How shared eligibility credentials could help assets circulate across Ethereum networks.
+- [How to choose a privacy solution on Ethereum](https://helloredwan.me/choosing-ethereum-privacy.html.md): A practical way to compare privacy options around a real institutional transaction.
 
 ## Optional
 
 - [LinkedIn](https://www.linkedin.com/in/redwanmeslem/): Professional profile.
-- [GitHub](https://github.com/Redoudou): Public code and projects.
+- [GitHub](https://github.com/Redoudou): Public code and research.

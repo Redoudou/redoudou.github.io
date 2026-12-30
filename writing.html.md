@@ -1,23 +1,29 @@
 # Writing
 
-## A passport for tokenized assets
+LinkedIn
 
-[Read on LinkedIn](https://www.linkedin.com/pulse/passport-problem-why-tokenized-markets-need-shared-identity-meslem-iryvf)  [Shibui research (ERC-3643)](https://hub.entethalliance.org/rnd-rwa-erc3643-eas/)
+## [A passport for tokenized assets](https://www.linkedin.com/pulse/passport-problem-why-tokenized-markets-need-shared-identity-meslem-iryvf)
 
-## AP2 for Ethereum settlement
+Could investors prove eligibility once and reuse that proof across markets?
 
-[Read the Rialto research](https://hub.entethalliance.org/rialto-ap2-eth/)
+[Shibui research (ERC-3643)](https://hub.entethalliance.org/rnd-rwa-erc3643-eas/)
 
-## Ethereum Governance Futures
+## [AP2 for Ethereum settlement](https://hub.entethalliance.org/rialto-ap2-eth/)
 
-[Read the research draft](https://helloredwan.me/Ethereum-Governance-Futures/)  [How Ethereum changes](https://intelligence.entethalliance.org/atlas.html)
+Rialto tests whether an AI agent’s payment matches what the buyer approved.
 
-## How to choose a privacy solution on Ethereum
+## [Ethereum Governance Futures](https://helloredwan.me/Ethereum-Governance-Futures/)
 
-[Read article](https://helloredwan.me/choosing-ethereum-privacy.html)
+Who should be accountable for Ethereum upgrades when no one is in charge?
 
-## Running an organization with agents
+[Ethereum Atlas](https://intelligence.entethalliance.org/atlas.html)
 
-[Read article](https://helloredwan.me/ai-operations.html)
+## [How to choose a privacy solution on Ethereum](https://helloredwan.me/choosing-ethereum-privacy.html)
+
+A private credit trade shows who needs to see each detail and who only needs proof.
+
+## [Running an organization with agents](https://helloredwan.me/ai-operations.html)
+
+I use AI agents to prepare briefs and track follow-ups while people make the decisions.
 
 Source: https://helloredwan.me/writing.html

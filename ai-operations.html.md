@@ -1,4 +1,4 @@
-[←   All writing](https://helloredwan.me/writing.html)   AI & Operations
+AI & Operations
 
 # Running an organization with agents
 

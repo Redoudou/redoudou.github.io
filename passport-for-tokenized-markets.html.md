@@ -1,4 +1,4 @@
-[←   All writing](https://helloredwan.me/writing.html)   Identity & tokenization
+Identity & tokenization
 
 # A passport for tokenized markets
 

@@ -15,9 +15,9 @@ I have participated in an ERC-3643 Association delegation to the **SEC Crypto Ta
 
 ## Explore my work
 
-- [Ethereum tools and research](/projects.html)
+- [Work](/projects.html)
 - [Speaking and media](/speaking-media.html)
-- [Running an organization with agents](/ai-operations.html)
+- [Writing](/writing.html)
 
 ## Public references
 
