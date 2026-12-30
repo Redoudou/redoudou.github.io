@@ -1,4 +1,4 @@
-[←   Back to Selected work](https://helloredwan.me/index.html#stage-work)   AI & Operations
+[←   All writing](https://helloredwan.me/writing.html)   AI & Operations
 
 # Running an organization with agents
 

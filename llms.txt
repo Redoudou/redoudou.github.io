@@ -12,6 +12,13 @@ This personal website contains his professional profile, project index, speaking
 - [Homepage](https://helloredwan.me/index.html.md): Current role and professional focus.
 - [Projects](https://helloredwan.me/projects.html.md): Ethereum Intelligence, Policy Tracker, Shibui, Rialto, protocol tools and earlier ChainSafe work.
 - [Speaking and media](https://helloredwan.me/speaking-media.html.md): Dated appearances, topics, recordings and event links.
+
+## Writing
+
+- [All writing](https://helloredwan.me/writing.html.md): Essays and research on Ethereum, financial markets and AI agents.
+- [Can an AI agent pay the same invoice twice?](https://helloredwan.me/rialto-ap2-payments.html.md): Rialto, AP2 and Ethereum payments.
+- [When should you build around an EIP?](https://helloredwan.me/ethereum-protocol-changes.html.md): Planning for Ethereum upgrades as proposals change.
+- [Governing Ethereum as global public infrastructure](https://helloredwan.me/Ethereum-Governance-Futures/): Personal research draft on governance and funding.
 - [Running an organization with agents](https://helloredwan.me/ai-operations.html.md): Connecting information and workflows with human ownership and review.
 - [A passport for tokenized markets](https://helloredwan.me/passport-for-tokenized-markets.html.md): Shared investor eligibility across Ethereum networks.
 - [How to choose a privacy solution on Ethereum](https://helloredwan.me/choosing-ethereum-privacy.html.md): Comparing privacy options for institutional transactions.

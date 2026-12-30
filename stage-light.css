@@ -221,6 +221,7 @@ body { margin: 0; }
 }
 #redwan-design-directions .story-header p { max-width: 53ch; margin: 0 0 14px; color: var(--muted); font-size: clamp(17px, 2.2cqw, 22px); }
 #redwan-design-directions .story-header .story-byline { margin: 0; font-size: 14px; }
+#redwan-design-directions .story-header + .story-copy { padding-top: 24px; }
 #redwan-design-directions .story-copy { font-size: clamp(16px, 1.8cqw, 18px); line-height: 1.67; }
 #redwan-design-directions .story-copy h2,
 #redwan-design-directions .story-sources h2 { margin: 30px 0 10px; font: 400 clamp(25px, 3.3cqw, 34px)/1.1 Georgia, serif; }
@@ -242,7 +243,8 @@ body { margin: 0; }
 }
 #redwan-design-directions .stage-skip:focus { transform: translateY(0); }
 
-#redwan-design-directions .direction-nav nav a[aria-current="page"] {
+#redwan-design-directions .direction-nav nav a[aria-current="page"],
+#redwan-design-directions .direction-nav nav a[aria-current="location"] {
   color: #dceaa1;
   text-decoration: underline;
   text-underline-offset: 5px;

@@ -1,4 +1,4 @@
-[←   Back to Selected work](https://helloredwan.me/index.html#stage-work)   Privacy & market infrastructure
+[←   All writing](https://helloredwan.me/writing.html)   Privacy & market infrastructure
 
 # How to choose a privacy solution on Ethereum
 

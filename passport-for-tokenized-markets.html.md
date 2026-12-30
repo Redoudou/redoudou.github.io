@@ -1,4 +1,4 @@
-[←   Back to Selected work](https://helloredwan.me/index.html#stage-work)   Identity & tokenization
+[←   All writing](https://helloredwan.me/writing.html)   Identity & tokenization
 
 # A passport for tokenized markets
 

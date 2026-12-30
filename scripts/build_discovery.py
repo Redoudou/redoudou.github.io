@@ -14,6 +14,12 @@ PAGES = {
                    'Redwan Meslem, Executive Director of the Enterprise Ethereum Alliance, on digital asset strategy, Ethereum protocol research and institutional implementation.', 'ProfilePage'),
     'projects.html': ('Ethereum & Tokenization Projects | Redwan Meslem',
                       'Ethereum tools and research by Redwan Meslem: tokenization, digital identity, agent payments, protocol intelligence and institutional adoption.', 'CollectionPage'),
+    'writing.html': ('Writing | Redwan Meslem',
+                     'Essays and research by Redwan Meslem on Ethereum governance, protocol upgrades, tokenization, privacy and AI agents.', 'CollectionPage'),
+    'rialto-ap2-payments.html': ('Can an AI agent pay the same invoice twice? | Redwan Meslem',
+                                 'Rialto explores how to link an AP2 authorization to one Ethereum payment when an agent retries a transfer.', 'Article'),
+    'ethereum-protocol-changes.html': ('When should you build around an EIP? | Redwan Meslem',
+                                       'What the switch from EIP-3074 to EIP-7702 in Pectra tells wallet teams about planning for Ethereum upgrades.', 'Article'),
     'ai-operations.html': ('Running an Organization with Agents | Redwan Meslem',
                            'Redwan Meslem on using agents to coordinate organizational workflows, connect information and keep people responsible for decisions.', 'Article'),
     'speaking-media.html': ('Blockchain & Institutional Finance Talks | Redwan Meslem',
@@ -24,6 +30,8 @@ PAGES = {
                                       'A practical way to compare privacy options around a real institutional transaction.', 'Article'),
 }
 ARTICLE_TOPICS = {
+    'rialto-ap2-payments.html': ['Rialto', 'Agent Payments Protocol', 'Ethereum settlement'],
+    'ethereum-protocol-changes.html': ['Ethereum protocol management', 'EIP-3074', 'EIP-7702', 'Pectra'],
     'ai-operations.html': ['Organizational operations', 'AI agents', 'Human oversight'],
     'passport-for-tokenized-markets.html': ['Tokenization', 'Investor eligibility', 'ERC-3643'],
     'choosing-ethereum-privacy.html': ['Ethereum privacy', 'Market infrastructure', 'Institutional adoption'],
@@ -137,6 +145,13 @@ This personal website contains his professional profile, project index, speaking
 - [Homepage](https://helloredwan.me/index.html.md): Current role and professional focus.
 - [Projects](https://helloredwan.me/projects.html.md): Ethereum Intelligence, Policy Tracker, Shibui, Rialto, protocol tools and earlier ChainSafe work.
 - [Speaking and media](https://helloredwan.me/speaking-media.html.md): Dated appearances, topics, recordings and event links.
+
+## Writing
+
+- [All writing](https://helloredwan.me/writing.html.md): Essays and research on Ethereum, financial markets and AI agents.
+- [Can an AI agent pay the same invoice twice?](https://helloredwan.me/rialto-ap2-payments.html.md): Rialto, AP2 and Ethereum payments.
+- [When should you build around an EIP?](https://helloredwan.me/ethereum-protocol-changes.html.md): Planning for Ethereum upgrades as proposals change.
+- [Governing Ethereum as global public infrastructure](https://helloredwan.me/Ethereum-Governance-Futures/): Personal research draft on governance and funding.
 - [Running an organization with agents](https://helloredwan.me/ai-operations.html.md): Connecting information and workflows with human ownership and review.
 - [A passport for tokenized markets](https://helloredwan.me/passport-for-tokenized-markets.html.md): Shared investor eligibility across Ethereum networks.
 - [How to choose a privacy solution on Ethereum](https://helloredwan.me/choosing-ethereum-privacy.html.md): Comparing privacy options for institutional transactions.

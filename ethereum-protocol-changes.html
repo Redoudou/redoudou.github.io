@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When should you build around an EIP? | Redwan Meslem</title>
+<link rel="stylesheet" href="stage-light.css?v=1afde7492dfc">
+
+<!-- Discovery metadata -->
+<meta name="description" content="What the switch from EIP-3074 to EIP-7702 in Pectra tells wallet teams about planning for Ethereum upgrades.">
+<meta name="author" content="Redwan Meslem">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="When should you build around an EIP? | Redwan Meslem">
+<meta name="twitter:description" content="What the switch from EIP-3074 to EIP-7702 in Pectra tells wallet teams about planning for Ethereum upgrades.">
+<meta name="twitter:image" content="https://helloredwan.me/assets/img/redwan-meslem.webp">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Redwan Meslem">
+<meta property="og:title" content="When should you build around an EIP? | Redwan Meslem">
+<meta property="og:description" content="What the switch from EIP-3074 to EIP-7702 in Pectra tells wallet teams about planning for Ethereum upgrades.">
+<meta property="og:url" content="https://helloredwan.me/ethereum-protocol-changes.html">
+<meta property="og:image" content="https://helloredwan.me/assets/img/redwan-meslem.webp">
+<meta property="og:image:alt" content="Redwan Meslem speaking at an event">
+<link rel="canonical" href="https://helloredwan.me/ethereum-protocol-changes.html">
+<link rel="describedby" href="https://helloredwan.me/llms.txt" type="text/plain">
+<link rel="alternate" type="text/markdown" href="https://helloredwan.me/ethereum-protocol-changes.html.md" title="Plain-text page">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://helloredwan.me/#redwan-meslem",
+      "name": "Redwan Meslem",
+      "url": "https://helloredwan.me/",
+      "jobTitle": "Executive Director",
+      "description": "Executive Director of the Enterprise Ethereum Alliance, working on institutional blockchain adoption, Ethereum, tokenization and open standards.",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Enterprise Ethereum Alliance",
+        "url": "https://entethalliance.org/"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/redwanmeslem/",
+        "https://github.com/Redoudou",
+        "https://entethalliance.org/Board%20Member/redwan-meslem/"
+      ],
+      "knowsAbout": [
+        "Institutional blockchain adoption",
+        "Ethereum",
+        "Decentralized systems",
+        "Tokenization of financial assets",
+        "Digital asset strategy",
+        "Blockchain interoperability and open standards",
+        "Digital identity and attestations"
+      ],
+      "image": "https://helloredwan.me/assets/img/redwan-meslem.webp"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://helloredwan.me/#website",
+      "name": "Redwan Meslem",
+      "url": "https://helloredwan.me/",
+      "publisher": {
+        "@id": "https://helloredwan.me/#redwan-meslem"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://helloredwan.me/ethereum-protocol-changes.html#page",
+      "url": "https://helloredwan.me/ethereum-protocol-changes.html",
+      "name": "When should you build around an EIP? | Redwan Meslem",
+      "description": "What the switch from EIP-3074 to EIP-7702 in Pectra tells wallet teams about planning for Ethereum upgrades.",
+      "isPartOf": {
+        "@id": "https://helloredwan.me/#website"
+      },
+      "inLanguage": "en",
+      "headline": "When should you build around an EIP?",
+      "author": {
+        "@id": "https://helloredwan.me/#redwan-meslem"
+      },
+      "about": [
+        "Ethereum protocol management",
+        "EIP-3074",
+        "EIP-7702",
+        "Pectra"
+      ]
+    }
+  ]
+}
+</script>
+<!-- /Discovery metadata -->
+</head>
+<body><div id="redwan-design-directions">
+<a class="stage-skip" href="#main-content">Skip to content</a>
+<div id="ethereum-protocol-changes" class="direction stage story">
+  <header class="direction-nav">
+    <a href="/">helloredwan.me</a>
+    <nav aria-label="Main navigation"><a href="projects.html">Work</a>
+<a href="speaking-media.html">Speaking</a>
+<a href="writing.html" aria-current="location">Writing</a></nav>
+  </header>
+  <main class="story-inner" id="main-content">
+    <a class="story-back" href="writing.html"><span aria-hidden="true">←&nbsp;</span> All writing</a>
+    <header class="story-header">
+      <span class="research-topic">Protocol management</span>
+      <h1>When should you build around an EIP?</h1>
+      <p>When Ethereum developers replaced EIP-3074 with EIP-7702, what could a wallet team keep and what did it have to rebuild?</p>
+      <p class="story-byline">Redwan Meslem</p>
+    </header>
+    <article class="story-copy">
+      <p>Imagine a customer opens your wallet app to send a dollar stablecoin. They have enough to make the payment, but they have no ETH to cover the network fee. You’d like to pay that fee for them.</p>
+      <p>In April 2024, Ethereum developers agreed to test a way to do that. They selected Ethereum Improvement Proposal (EIP) 3074 for the first developer network of the Pectra upgrade. Would you have put it on your product roadmap?</p>
+
+      <h2>What changed before Pectra went live</h2>
+      <p>EIP-3074 proposed two new instructions that would let a contract act on a user’s behalf. After discussions among wallet developers, researchers and the teams building Ethereum’s software, a different design took its place.</p>
+      <p>When Pectra went live on May 7, 2025, it included EIP-7702. An account holder could now authorize their account to use code at another address. A wallet could use that capability to support sponsored transactions. If you had already built the screen showing customers who would pay the fee, you could keep it. If you had built the software that requested their signature for EIP-3074, you’d have to revisit it.</p>
+
+      <h2>Which decision are you making?</h2>
+      <p>I’d check two records before committing engineering time. The EIP tells you how the proposed change works and how far the specification has progressed. The plan for the upgrade tells you whether the teams building Ethereum’s software are considering it, testing it or preparing to ship it.</p>
+      <p><strong>When the design is open,</strong> bring a real transaction to the discussion. For the wallet, what happens if a customer approves a transfer and the sponsor refuses to pay the fee? This is when a concrete failure case can influence the design.</p>
+      <p><strong>When developers are testing the change,</strong> build a small prototype. Run the same transfer through the software your customers will use. Check what the customer signs, who pays and what your support team sees if the transfer fails.</p>
+      <p><strong>When the upgrade is scheduled,</strong> check the final scope, the software releases and the activation date. Confirm that your wallet and fee provider support the feature on the network you serve before promising a launch.</p>
+      <p>I’d have put one test on the roadmap in April 2024. Can a customer with no ETH send a stablecoin while we cover and reconcile the fee? That test would have been useful under either proposal.</p>
+    </article>
+    <section class="story-sources" aria-label="Sources and related work">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://github.com/ethereum/pm/blob/master/AllCoreDevs-EL-Meetings/Meeting%20185.md">AllCoreDevs meeting 185 notes</a></li>
+        <li><a href="https://paragraph.com/@timbeiko/allcoredevs-update-017-pectra">Tim Beiko on how Pectra’s scope changed</a></li>
+        <li><a href="https://eips.ethereum.org/EIPS/eip-3074">EIP-3074 and its withdrawal</a></li>
+        <li><a href="https://eips.ethereum.org/EIPS/eip-7702">EIP-7702 and account delegation</a></li>
+        <li><a href="https://ethereum.org/roadmap/pectra/">Pectra activation on Ethereum</a></li>
+        <li><a href="https://eips.ethereum.org/EIPS/eip-1">EIP-1 on proposal status</a></li>
+        <li><a href="https://eips.ethereum.org/EIPS/eip-7723">EIP-7723 on network upgrade inclusion</a></li>
+      </ul>
+      <h2>Related work</h2>
+      <ul>
+        <li><a href="https://helloredwan.me/Ethereum-Governance-Futures/">Governing Ethereum as global public infrastructure</a></li>
+        <li><a href="https://intelligence.entethalliance.org/atlas.html">How Ethereum changes · EEA guide</a></li>
+        <li><a href="https://intelligence.entethalliance.org/eip-matrix.html">Ethereum Change &amp; Impact Map</a></li>
+      </ul>
+    </section>
+  </main>
+</div>
+</div></body>
+</html>

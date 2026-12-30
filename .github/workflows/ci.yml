@@ -33,7 +33,8 @@ jobs:
       - name: Preserve standalone pages and the production domain
         run: |
           sudo chown -R "$(id -u):$(id -g)" _site
-          standalone=(index.html speaking-media.html projects.html ai-operations.html
+          standalone=(index.html speaking-media.html projects.html writing.html ai-operations.html
+            rialto-ap2-payments.html ethereum-protocol-changes.html
             passport-for-tokenized-markets.html choosing-ethereum-privacy.html stage-light.css)
           cp "${standalone[@]}" CNAME _site/
           cp robots.txt llms.txt sitemap-main.xml profile.md *.html.md _site/
