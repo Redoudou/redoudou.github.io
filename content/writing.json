@@ -1,0 +1,36 @@
+[
+  {
+    "title": "A passport for tokenized assets",
+    "url": "https://www.linkedin.com/pulse/passport-problem-why-tokenized-markets-need-shared-identity-meslem-iryvf",
+    "label": "LinkedIn",
+    "description": "Could investors prove eligibility once and reuse that proof across markets?",
+    "related": {
+      "title": "Shibui research (ERC-3643)",
+      "url": "https://hub.entethalliance.org/rnd-rwa-erc3643-eas/"
+    }
+  },
+  {
+    "title": "AP2 for Ethereum settlement",
+    "url": "https://hub.entethalliance.org/rialto-ap2-eth/",
+    "description": "Rialto tests whether an AI agent’s payment matches what the buyer approved."
+  },
+  {
+    "title": "Ethereum Governance Futures",
+    "url": "https://helloredwan.me/Ethereum-Governance-Futures/",
+    "description": "Who should be accountable for Ethereum upgrades when no one is in charge?",
+    "related": {
+      "title": "Ethereum Atlas",
+      "url": "https://intelligence.entethalliance.org/atlas.html"
+    }
+  },
+  {
+    "title": "How to choose a privacy solution on Ethereum",
+    "url": "choosing-ethereum-privacy.html",
+    "description": "A private credit trade shows who needs to see each detail and who only needs proof."
+  },
+  {
+    "title": "Running an organization with agents",
+    "url": "ai-operations.html",
+    "description": "I use AI agents to prepare briefs and track follow-ups while people make the decisions."
+  }
+]

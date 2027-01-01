@@ -1,0 +1,57 @@
+{
+  "index.html": {
+    "title": "Redwan Meslem | Executive Director, Enterprise Ethereum Alliance",
+    "description": "Redwan Meslem leads the Enterprise Ethereum Alliance, bringing financial institutions and Ethereum teams together on stablecoins, tokenization and open standards.",
+    "type": "ProfilePage"
+  },
+  "projects.html": {
+    "title": "Work | Redwan Meslem",
+    "description": "Redwan Meslem’s work leading the Enterprise Ethereum Alliance, launching Ethereum Intelligence and building developer tools at ChainSafe.",
+    "type": "CollectionPage"
+  },
+  "writing.html": {
+    "title": "Writing | Redwan Meslem",
+    "description": "Articles and research on investor eligibility, Shibui, Rialto, AP2 payments, Ethereum governance, privacy and AI agents.",
+    "type": "CollectionPage"
+  },
+  "ai-operations.html": {
+    "title": "Running an Organization with Agents | Redwan Meslem",
+    "description": "Redwan Meslem on using agents to coordinate organizational workflows, connect information and keep people responsible for decisions.",
+    "type": "Article",
+    "topics": [
+      "Organizational operations",
+      "AI agents",
+      "Human oversight"
+    ]
+  },
+  "speaking-media.html": {
+    "title": "Speaking | Redwan Meslem",
+    "description": "Talks, panels and interviews with Redwan Meslem on Ethereum, institutional blockchain adoption, tokenization and financial infrastructure.",
+    "type": "CollectionPage"
+  },
+  "passport-for-tokenized-markets.html": {
+    "title": "A passport for tokenized markets | Redwan Meslem",
+    "description": "How shared eligibility credentials could help assets circulate across Ethereum networks.",
+    "type": "Article",
+    "topics": [
+      "Tokenization",
+      "Investor eligibility",
+      "ERC-3643"
+    ]
+  },
+  "choosing-ethereum-privacy.html": {
+    "title": "How to choose a privacy solution on Ethereum | Redwan Meslem",
+    "description": "A practical way to compare privacy options around a real institutional transaction.",
+    "type": "Article",
+    "topics": [
+      "Ethereum privacy",
+      "Market infrastructure",
+      "Institutional adoption"
+    ]
+  },
+  "aboutme.html": {
+    "title": "About Redwan Meslem",
+    "description": "Redwan Meslem’s background at the Enterprise Ethereum Alliance and ChainSafe, speaking appearances and public references.",
+    "type": "ProfilePage"
+  }
+}
