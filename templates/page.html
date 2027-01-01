@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <meta name="author" content="$author">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="stylesheet" href="/stage-light.css?v=$version">
+  <link rel="canonical" href="$canonical">
+  <link rel="alternate" type="application/rss+xml" href="${base}feed.xml" title="Writing">
+  <link rel="alternate" type="text/markdown" href="$markdown" title="Plain-text page">
+  <link rel="describedby" href="${base}llms.txt" type="text/plain">
+  <meta property="og:type" content="$og_type">
+  <meta property="og:site_name" content="$author">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:image" content="$portrait">
+  <meta property="og:image:alt" content="$author speaking at an event">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="$title">
+  <meta name="twitter:description" content="$description">
+  <meta name="twitter:image" content="$portrait">
+  <script type="application/ld+json">$schema</script>
+</head>
+<body>
+  <a class="stage-skip" href="#$skip">Skip to content</a>
+  <div class="stage"$section_id>
+    <header class="direction-nav">
+      <a href="/"$home_current>$domain</a>
+      <nav aria-label="Main navigation">
+        $navigation
+      </nav>
+    </header>
+    <span id="new-tab" hidden>Opens in a new tab</span>
+$main
+  </div>
+</body>
+</html>

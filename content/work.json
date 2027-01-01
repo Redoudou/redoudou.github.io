@@ -1,0 +1,72 @@
+{
+  "programs": [
+    {
+      "title": "Enterprise Ethereum Alliance",
+      "url": "https://entethalliance.org/about/",
+      "label": "Executive Director · Since January 2025",
+      "description": "We’ve brought financial institutions and Ethereum startups together at 90+ events worldwide to discuss stablecoins and tokenization."
+    },
+    {
+      "title": "Ethereum Intelligence",
+      "url": "https://intelligence.entethalliance.org/",
+      "label": "Program",
+      "description": "I launched monthly briefings where financial institutions can ask Ethereum engineers how upgrades will affect their systems.",
+      "id": "ethereum-intelligence",
+      "home_description": "Monthly briefings bring financial institutions and Ethereum engineers together to discuss upcoming upgrades."
+    }
+  ],
+  "research": [
+    {
+      "title": "Shibui",
+      "url": "https://hub.entethalliance.org/rnd-rwa-erc3643-eas/",
+      "description": "A prototype for checking investor eligibility with ERC-3643 tokens and Ethereum attestations."
+    },
+    {
+      "title": "Rialto",
+      "url": "https://hub.entethalliance.org/rialto-ap2-eth/",
+      "description": "An experiment linking payment authorizations under AP2 to transactions on Ethereum."
+    },
+    {
+      "title": "Ethereum Governance Futures",
+      "url": "https://helloredwan.me/Ethereum-Governance-Futures/",
+      "description": "My independent research into how Ethereum can govern shared infrastructure over the long term."
+    },
+    {
+      "title": "Ethereum Atlas",
+      "url": "https://intelligence.entethalliance.org/atlas.html",
+      "description": "A guide to who shapes Ethereum upgrades and where institutions can participate."
+    },
+    {
+      "title": "EIP Matrix",
+      "url": "https://intelligence.entethalliance.org/eip-matrix.html",
+      "description": "A way to identify which Ethereum proposals could affect a product or service."
+    },
+    {
+      "title": "Ethereum Transaction Cost Planner",
+      "url": "https://intelligence.entethalliance.org/gas-simulator.html",
+      "description": "A calculator for comparing transaction costs under the proposed EIP-2780 fee changes."
+    },
+    {
+      "title": "Digital Asset Policy Tracker",
+      "url": "https://policy.entethalliance.org/",
+      "description": "A map of digital asset policy changes across regulatory agencies."
+    },
+    {
+      "title": "Trellis",
+      "url": "https://hub.entethalliance.org/ops-finance/trellis/index.html",
+      "description": "A comparison of Ethereum rollups and other networks by stablecoin supply and total value locked."
+    }
+  ],
+  "chainsafe": [
+    {
+      "title": "web3.js",
+      "url": "https://github.com/web3/web3.js",
+      "description": "The JavaScript library developers use to interact with Ethereum."
+    },
+    {
+      "title": "Filecoin Substrate Bridge",
+      "url": "https://github.com/ChainSafe/filecoindot",
+      "description": "A bridge connecting Substrate applications to Filecoin storage."
+    }
+  ]
+}

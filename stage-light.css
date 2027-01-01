@@ -1,7 +1,6 @@
 html { background: #10151e; }
-body { margin: 0; }
 
-#redwan-design-directions { container-type: inline-size; }
+body { margin: 0; container-type: inline-size; }
 .stage {
   --gutter: clamp(20px, 5cqw, 64px);
   --paper: #10151e;
@@ -254,7 +253,7 @@ body { margin: 0; }
 .story-sources ul { margin: 0; padding: 0; list-style: none; }
 .story-sources a { display: inline-flex; align-items: center; min-height: 44px; color: var(--story-accent); text-underline-offset: 4px; }
 
-#redwan-design-directions .stage-skip {
+.stage-skip {
   position: absolute;
   z-index: 2;
   top: 10px;
@@ -264,4 +263,4 @@ body { margin: 0; }
   color: #10151e;
   transform: translateY(-160%);
 }
-#redwan-design-directions .stage-skip:focus { transform: translateY(0); }
+.stage-skip:focus { transform: translateY(0); }

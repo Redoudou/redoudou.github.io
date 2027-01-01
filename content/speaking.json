@@ -1,0 +1,186 @@
+{
+  "2026": [
+    {
+      "title": "Scaling capital markets with Dan Doney of DTCC",
+      "url": "https://luma.com/eea-dtcc-privacy",
+      "label": "6 November 2026 · Enterprise Ethereum Alliance and The Rollup · New York",
+      "description": "Dan and I discussed how to keep trades private across blockchain networks.",
+      "image": {
+        "src": "assets/img/events/dtcc-fireside.webp",
+        "width": "2048",
+        "height": "1365",
+        "alt": "Dan Doney and Redwan Meslem in conversation on stage in New York"
+      },
+      "featured": true,
+      "home_label": "Fireside · Nov 6, 2026"
+    },
+    {
+      "title": "Fireside with Christine Moy, Apollo",
+      "url": "https://www.youtube.com/watch?v=SIq8x2nVIM8",
+      "label": "5 June 2026 · Vault Summit · New York",
+      "description": "Institutional migration onchain.",
+      "image": {
+        "src": "assets/img/events/apollo-nyse.webp",
+        "width": "560",
+        "height": "373",
+        "alt": "Fireside with Christine Moy of Apollo at the New York Stock Exchange, June 2026"
+      }
+    },
+    {
+      "title": "Fireside with DTCC & BNY",
+      "url": "https://www.youtube.com/watch?v=3d8sqTiD2kM",
+      "label": "4 June 2026 · Stable Summit · New York",
+      "description": "From T+1 to T+0: what happens when post-trade goes onchain.",
+      "image": {
+        "src": "assets/img/events/dtcc-bny.webp",
+        "width": "1200",
+        "height": "800",
+        "alt": "DTCC and BNY fireside at Stable Summit in New York, June 2026"
+      }
+    },
+    {
+      "title": "Panel with Stripe, Coinbase, Crossmint & Merit Systems",
+      "url": "https://www.youtube.com/watch?v=SP-8VTVFJCU",
+      "label": "3 June 2026 · Agentic Finance Summit",
+      "description": "Assembling the agent payments stack."
+    },
+    {
+      "title": "Panel with Franklin Templeton, Morpho, Spiko & Hyli",
+      "url": "https://www.youtube.com/watch?v=Nt0ZKZqPU9I",
+      "label": "April 2026 · Vault Summit · Cannes",
+      "description": "Onchain money market funds and DeFi vaults: competing for the base rate."
+    },
+    {
+      "title": "Fireside with Tony McLaughlin, Ubyx",
+      "url": "https://www.youtube.com/watch?v=zLFXI-qbZgM",
+      "label": "March 2026 · Stable Summit · Cannes",
+      "description": "Architecting singleness of money."
+    },
+    {
+      "title": "Panel with Ubyx & Generic Money",
+      "url": "https://www.youtube.com/watch?v=BPJhNCDWcxA",
+      "label": "March 2026 · Stable Summit · Cannes",
+      "description": "Stablecoin distribution and interoperability: from issuance to ubiquity."
+    },
+    {
+      "title": "LFDT Summit at DTCC",
+      "label": "January 2026",
+      "description": "Moderated a discussion on standards in digital asset markets."
+    },
+    {
+      "title": "Conversation with Morpho & S&P Global",
+      "url": "https://www.youtube.com/watch?v=qjNiIQIJt8I",
+      "label": "Enterprise on Ethereum Live",
+      "description": "Enterprise on Ethereum, session 3."
+    },
+    {
+      "title": "Conversation with The Graph, Gateway.fm & Hacken",
+      "url": "https://www.youtube.com/watch?v=m4Egt41YcCo",
+      "label": "Enterprise on Ethereum Live",
+      "description": "Enterprise on Ethereum, session 2."
+    },
+    {
+      "title": "Conversation with Polygon, Nethermind & MetaSig",
+      "url": "https://www.youtube.com/watch?v=-LTDw430tjw",
+      "label": "Enterprise on Ethereum Live",
+      "description": "Enterprise on Ethereum, session 1."
+    }
+  ],
+  "2025": [
+    {
+      "title": "Panel with Bitcoin Suisse, QCP, GFO-X & Qubit Underwriting",
+      "label": "December 2025 · ADFW · ADGM, Abu Dhabi",
+      "image": {
+        "src": "assets/img/events/adfw-2025.webp",
+        "width": "560",
+        "height": "373",
+        "alt": "ADGM panel with Bitcoin Suisse, QCP, GFO-X and Qubit Underwriting, December 2025"
+      }
+    },
+    {
+      "title": "SEC Crypto Task Force",
+      "url": "https://www.sec.gov/files/ctf-memo-erc-3643-association-071625.pdf",
+      "label": "July 2025",
+      "description": "Participated in the ERC-3643 Association delegation on token standards."
+    },
+    {
+      "title": "The Power of Open Standards",
+      "url": "https://content.chainlink.video/smartcon/watch/vtt4ykxBe9jEAabfA6V8Z2",
+      "label": "SmartCon · Chainlink"
+    },
+    {
+      "title": "How Public and Permissioned Networks are Converging",
+      "url": "https://www.youtube.com/watch?v=0wArQdOoZEI",
+      "label": "Sibos · SWIFT"
+    },
+    {
+      "title": "Breaking Into the Enterprise Market",
+      "url": "https://www.youtube.com/watch?v=ukW0XCwaZ6s",
+      "label": "EthCC"
+    },
+    {
+      "title": "TradFi meets DeFi",
+      "url": "https://x.com/EntEthAlliance/status/1969157194752147470",
+      "description": "A discussion with participants from DTCC, JPMorgan, Plume and Chainlink."
+    },
+    {
+      "title": "NACHA",
+      "url": "https://payments.nacha.org/session/ethereum-open-business-how-institutions-are-using-blockchain-real-world",
+      "description": "Ethereum Is Open for Business: How Institutions Are Using Blockchain in the Real World."
+    },
+    {
+      "title": "1871 keynote",
+      "url": "https://1871.com/innovation-labs/emerging-tech-summit/",
+      "description": "Why Ethereum for Enterprises."
+    },
+    {
+      "title": "Singapore Insight Forum",
+      "description": "Ethereum workshop."
+    },
+    {
+      "title": "ETHDenver at Circle",
+      "description": "How to Build for Enterprises."
+    }
+  ],
+  "2024": [
+    {
+      "title": "EthSafari Kenya",
+      "description": "Enterprise adoption."
+    }
+  ],
+  "2022": [
+    {
+      "title": "Consensus",
+      "url": "https://youtu.be/jHB-k6H5T0k?t=528",
+      "description": "EIP 3074."
+    },
+    {
+      "title": "IPFS Force",
+      "url": "https://twitter.com/force_ipfs/status/1480879442767474692",
+      "description": "Filecoin Substrate Bridge."
+    },
+    {
+      "title": "EthToronto",
+      "description": "Mentor and judge."
+    }
+  ],
+  "2021": [
+    {
+      "title": "CSCON",
+      "url": "https://www.youtube.com/watch?v=s-f2JJk4Q44&t=35s",
+      "description": "Cross-chain messaging."
+    }
+  ],
+  "undated": [
+    {
+      "title": "Interview with COTI",
+      "url": "https://www.youtube.com/watch?v=qNaMSZTyxA4",
+      "label": "Onchain Confidential · COTI",
+      "description": "The data you hold is the data you’re liable for. Hosted by Amateo."
+    },
+    {
+      "title": "TOKEN2049 Singapore",
+      "description": "Values in Web3."
+    }
+  ]
+}
