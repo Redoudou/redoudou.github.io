@@ -2,6 +2,7 @@
 import json
 import re
 import unittest
+from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
@@ -70,6 +71,38 @@ class SiteTest(unittest.TestCase):
         for path in ('index.html', 'speaking-media.html'):
             self.assertIn('assets/img/events/dtcc-fireside.webp', read(path))
 
+    def test_featured_work(self):
+        home = read('index.html')
+        links = Document('index.html').links
+        cards = [a['href'] for a in links if a.get('class') == 'card-link']
+        work = json.loads((ROOT / 'content/work.json').read_text(encoding='utf-8'))
+        program = next(p for p in work['programs'] if p.get('show_on_home'))
+        self.assertEqual(program['id'], 'ethereum-intelligence')
+        self.assertEqual(cards, [program['url'], 'https://luma.com/eea-dtcc-privacy'])
+        self.assertIn(program['description'], unescape(home))
+        self.assertNotIn('>Program</p>', home)
+        self.assertIn('Event details', home)
+        portrait = next(img for img in links if img.get('class') == 'direction-photo')
+        sources = [item.split()[0] for item in portrait['srcset'].split(',')]
+        self.assertIn(portrait['src'], sources)
+        self.assertGreater(len(set(sources)), 1)
+        for src in sources:
+            self.assertTrue((OUT / src).is_file(), src)
+
+    def test_speaking_entries(self):
+        events = json.loads((ROOT / 'content/speaking.json').read_text(encoding='utf-8'))
+        entries = [event for year in events.values() for event in year]
+        page = read('speaking-media.html')
+        notes = re.findall(r'<article class="appearance-note"[^>]*>(.*?)</article>', page, re.S)
+        titles = [e['title'] for e in entries if not e.get('url')]
+        self.assertEqual(len(notes), len(titles))
+        for note, title in zip(notes, titles):
+            self.assertIn(title, unescape(note))
+            self.assertNotIn('<a ', note)
+        links = [a['href'] for a in Document('speaking-media.html').links
+                 if a.get('class') == 'card-link']
+        self.assertEqual(links, [e['url'] for e in entries if e.get('url')])
+
     def test_cards(self):
         for path in ('index.html', 'projects.html', 'writing.html', 'speaking-media.html'):
             links = Document(path).links
@@ -80,7 +113,9 @@ class SiteTest(unittest.TestCase):
                 self.assertIn('noopener', a.get('rel', '').split())
             if path == 'writing.html':
                 self.assertIn('linkedin.com/pulse/', cards[0]['href'])
-                self.assertTrue(any('erc3643' in a.get('href', '') for a in links))
+                related = [a['href'] for a in links if a.get('class') == 'related-link']
+                self.assertTrue(any('erc3643' in url for url in related))
+                self.assertTrue(any('atlas.html' in url for url in related))
 
     def test_discovery(self):
         urls = sitemap('sitemap-main.xml')

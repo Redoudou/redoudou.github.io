@@ -28,7 +28,7 @@ Open [localhost:8000](http://localhost:8000/). Rebuild after editing. The build 
 
 To add a hosted article, add its HTML fragment and a matching Article entry in `content/pages.json`, then link it in `content/writing.json`. To link an external article, add only a Writing card. The first Writing card is highlighted. A card with a URL opens in a new tab. An optional related link opens independently.
 
-Event photos go in `assets/img/events/`. Include the WebP path, width, height and alt text in the event record. Set `featured` for the wide Speaking card. The homepage reuses events with a `home_label` and programs with a `home_description`.
+Event photos go in `assets/img/events/`. Include the WebP path, width, height and alt text in the event record. Set `featured` for the wide Speaking card. Appearances without a URL are listed as plain entries after each year's links. The homepage leads with programs marked `show_on_home`, using the description from Work, followed by events with a `home_label`.
 
 ## Publishing
 

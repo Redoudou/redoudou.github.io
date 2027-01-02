@@ -12,7 +12,7 @@
       "label": "Program",
       "description": "I launched monthly briefings where financial institutions can ask Ethereum engineers how upgrades will affect their systems.",
       "id": "ethereum-intelligence",
-      "home_description": "Monthly briefings bring financial institutions and Ethereum engineers together to discuss upcoming upgrades."
+      "show_on_home": true
     }
   ],
   "research": [

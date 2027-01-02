@@ -20,6 +20,8 @@ class MainText(HTMLParser):
         attrs = dict(attrs)
         if tag == 'img':
             self.images.add(attrs['src'])
+            if 'srcset' in attrs:
+                self.images.update(option.split()[0] for option in attrs['srcset'].split(','))
         elif tag in ('h1', 'h2', 'h3'):
             self.out.append('\n\n' + '#' * int(tag[1]) + ' ')
         elif tag in ('p', 'div', 'section', 'article', 'details', 'summary', 'figure', 'figcaption'):
